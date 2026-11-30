@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.3.1] - 2026-11-30
+
+### Internal
+
+- Refresh development tooling dependencies: `@n8n/node-cli` 1.3.0, `n8n-workflow` 3.4.1, `prettier` 3.10.1, and `@types/node` 26.6.6.
+- No Typecast node source or public operation definitions changed.
+
 ## [1.3.0] - 2026-10-29
 
 ### Added
