@@ -64,7 +64,8 @@
     "eslint": "9.39.5",
     "n8n-workflow": "^3.0.1",
     "prettier": "^3.9.5",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "zod": "^4.6.7"
   },
   "overrides": {
     "axios": "^1.20.0",
